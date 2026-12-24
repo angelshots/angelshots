@@ -1,11 +1,13 @@
 <p align="center"
 
-![.](https://komarev.com/ghpvc/?username=itarinn&color=b4304c&label=^.^)
+![.](https://komarev.com/ghpvc/?username=itarinn&color=a85479&label=^.^)
 
 <p align="center"
 
 
-![](https://github.com/user-attachments/assets/d005dfea-9a4a-4afe-b713-742659d171e3)
+![](https://github.com/user-attachments/assets/bfa39d9d-aaa5-420c-adca-dd7f2a394699)
+
+
 
 
 
